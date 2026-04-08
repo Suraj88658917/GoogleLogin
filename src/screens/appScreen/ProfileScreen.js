@@ -1,14 +1,14 @@
 import { StyleSheet, Text, View } from 'react-native'
 import React from 'react'
 
-const TbNavigation = () => {
+const ProfileScreen = () => {
   return (
     <View>
-      <Text>TbNavigation</Text>
+      <Text>ProfileScreen</Text>
     </View>
   )
 }
 
-export default TbNavigation
+export default ProfileScreen
 
 const styles = StyleSheet.create({})
